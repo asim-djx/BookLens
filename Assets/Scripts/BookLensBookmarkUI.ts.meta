@@ -1,0 +1,56 @@
+- !<AssetImportMetadata/02c15aa2-bd88-4ef2-9bf2-60ef65ac6622>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 486fd75b-ab9f-4b5c-a1b0-9a55d71e1977
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 486fd75b-ab9f-4b5c-a1b0-9a55d71e1977
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 95e4a1b0-7017-4de0-91de-12e9470a938f
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/95e4a1b0-7017-4de0-91de-12e9470a938f>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  ComponentUid: 31fd1b85-6131-4d77-b720-c8fcbfa85a24
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    accentColor: false
+    cardHeight: false
+    cardWidth: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - cardWidth: !<float> 28.000000
+      cardHeight: !<float> 24.000000
+      accentColor: !<Vec4> {x: 0.980000, y: 0.750000, z: 0.280000, w: 1.000000}
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @ui {"widget":"label", "label":"Smart Bookmark UI Settings"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"Layout"}'
+    - '// @input float cardWidth = 29 {"hint":"Card width in centimeters"}'
+    - '// @input float cardHeight = 26 {"hint":"Card height in centimeters"}'
+    - '// @input vec4 accentColor = {0.98,0.75,0.28,1} {"hint":"Primary amber/gold accent color", "widget":"color"}'
+    - '// @ui {"widget":"group_end"}'

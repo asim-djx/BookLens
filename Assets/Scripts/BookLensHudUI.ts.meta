@@ -1,0 +1,56 @@
+- !<AssetImportMetadata/f0a4caca-bc70-41e1-8125-a60b84589314>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 4fe4c959-7c50-4f9c-8013-ba8ceaee8742
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 4fe4c959-7c50-4f9c-8013-ba8ceaee8742
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 053dee8e-14f4-4080-b07a-3b7b7867ad90
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/053dee8e-14f4-4080-b07a-3b7b7867ad90>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  ComponentUid: 969d26ec-1c4f-4486-8d38-f528c6c0618e
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    accentColor: false
+    hudHeight: false
+    hudWidth: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - hudWidth: !<float> 38.000000
+      hudHeight: 5.600000
+      accentColor: !<Vec4> {x: 0.350000, y: 0.850000, z: 0.950000, w: 1.000000}
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @ui {"widget":"label", "label":"BookLens Topbar HUD Settings"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"Appearance"}'
+    - '// @input float hudWidth = 48 {"hint":"HUD width in centimeters"}'
+    - '// @input float hudHeight = 5.4 {"hint":"HUD height in centimeters"}'
+    - '// @input vec4 accentColor = {0.35,0.85,0.95,1} {"hint":"Accent cyan color", "widget":"color"}'
+    - '// @ui {"widget":"group_end"}'

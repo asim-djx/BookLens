@@ -1,0 +1,76 @@
+- !<AssetImportMetadata/91499644-f944-46d1-a061-e6d42565bc7d>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 2b21aa59-5ba5-4a90-bcab-28e40cbe59d3
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 2b21aa59-5ba5-4a90-bcab-28e40cbe59d3
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 6bced005-a3b3-42c7-97c3-9b078738399a
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/6bced005-a3b3-42c7-97c3-9b078738399a>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  ComponentUid: 4cf06264-6460-435f-884f-f63ecc2f2c95
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    bookmarkUI: false
+    cameraObject: false
+    hudDampingFactor: false
+    hudDistance: false
+    hudHeightOffset: false
+    hudUI: false
+    locatorController: false
+    lookupUI: false
+    pomodoroMinutes: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - hudUI: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      bookmarkUI: !<MappingBased.AssignableType_2> 00000000-0000-0000-0000-000000000000
+      lookupUI: !<MappingBased.AssignableType_3> 00000000-0000-0000-0000-000000000000
+      locatorController: !<MappingBased.AssignableType_4> 00000000-0000-0000-0000-000000000000
+      cameraObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      pomodoroMinutes: !<float> 25.000000
+      hudDampingFactor: 0.080000
+      hudHeightOffset: !<float> 18.000000
+      hudDistance: !<float> 110.000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @ui {"widget":"label", "label":"BookLens Orchestrator"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"UI & Controller References"}'
+    - '// @input AssignableType_1 hudUI {"hint":"Reference to BookLens HUD UI"}'
+    - '// @input AssignableType_2 bookmarkUI {"hint":"Reference to BookLens Bookmark UI"}'
+    - '// @input AssignableType_3 lookupUI {"hint":"Reference to BookLens Lookup UI"}'
+    - '// @input AssignableType_4 locatorController {"hint":"Reference to 3D Book Locator Controller"}'
+    - '// @input SceneObject cameraObject {"hint":"Main Camera Object (if omitted, auto-discovered)"}'
+    - '// @ui {"widget":"group_end"}'
+    - '// @ui {"widget":"group_start", "label":"Timer & HUD Follow Settings"}'
+    - '// @input float pomodoroMinutes = 25 {"hint":"Default Pomodoro timer duration in minutes"}'
+    - '// @input float hudDampingFactor = 0.08 {"hint":"HUD follow smoothing factor (0.01 = sluggish, 0.15 = snappy)"}'
+    - '// @input float hudHeightOffset = 16 {"hint":"HUD vertical offset in cm above center of view"}'
+    - '// @input float hudDistance = 100 {"hint":"HUD distance in cm in front of camera"}'
+    - '// @ui {"widget":"group_end"}'

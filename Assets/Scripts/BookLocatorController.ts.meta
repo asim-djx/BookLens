@@ -1,0 +1,53 @@
+- !<AssetImportMetadata/8fe905ba-cbc5-4280-8d9a-eef3afafcf68>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> c27c6e14-73a3-42c5-8826-3ca2ca68a680
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> c27c6e14-73a3-42c5-8826-3ca2ca68a680
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> cdb7c753-fa35-471c-a06a-f6e42ca796fc
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/cdb7c753-fa35-471c-a06a-f6e42ca796fc>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  ComponentUid: eebd0ff6-8a09-4e8a-bded-b7d5484b580c
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    arrowFollowDistance: false
+    showNavArrow: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - arrowFollowDistance: !<float> 70.000000
+      showNavArrow: true
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @ui {"widget":"label", "label":"Book Locator 3D Settings"}'
+    - '// @ui {"widget":"separator"}'
+    - '// @ui {"widget":"group_start", "label":"Navigation Pointer"}'
+    - '// @input float arrowFollowDistance = 65 {"hint":"Distance in front of camera for arrow HUD in cm"}'
+    - '// @input bool showNavArrow = true {"hint":"Show navigational arrow"}'
+    - '// @ui {"widget":"group_end"}'
